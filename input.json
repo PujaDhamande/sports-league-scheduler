@@ -1,0 +1,117 @@
+{
+  "leagueName": "International Cricket League",
+  "teams": [
+    {
+      "name": "India",
+      "homeVenue": "Pune"
+    },
+    {
+      "name": "Australia",
+      "homeVenue": "Delhi"
+    },
+    {
+      "name": "England",
+      "homeVenue": "Mumbai"
+    },
+    {
+      "name": "South Africa",
+      "homeVenue": "Pune"
+    }
+  ],
+  "availableDates": [
+    "2027-01-10",
+    "2027-01-12",
+    "2027-01-14",
+    "2027-01-16",
+    "2027-01-18",
+    "2027-01-20"
+  ],
+  "timeSlots": [
+    "10:00",
+    "14:00"
+  ],
+  "venues": [
+    {
+      "name": "Pune",
+      "availableDates": [
+        "2027-01-10",
+        "2027-01-12",
+        "2027-01-14",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20"
+      ],
+      "availableTimeSlots": [
+        "10:00",
+        "14:00"
+      ]
+    },
+    {
+      "name": "Mumbai",
+      "availableDates": [
+        "2027-01-10",
+        "2027-01-12",
+        "2027-01-14",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20"
+      ],
+      "availableTimeSlots": [
+        "10:00",
+        "14:00"
+      ]
+    },
+    {
+      "name": "Delhi",
+      "availableDates": [
+        "2027-01-10",
+        "2027-01-12",
+        "2027-01-14",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20"
+      ],
+      "availableTimeSlots": [
+        "10:00",
+        "14:00"
+      ]
+    }
+  ],
+  "venueDistancesKm": [
+    {
+      "from": "Pune",
+      "to": "Pune",
+      "distanceKm": 0
+    },
+    {
+      "from": "Mumbai",
+      "to": "Mumbai",
+      "distanceKm": 0
+    },
+    {
+      "from": "Delhi",
+      "to": "Delhi",
+      "distanceKm": 0
+    },
+    {
+      "from": "Pune",
+      "to": "Mumbai",
+      "distanceKm": 150
+    },
+    {
+      "from": "Pune",
+      "to": "Delhi",
+      "distanceKm": 1400
+    },
+    {
+      "from": "Mumbai",
+      "to": "Delhi",
+      "distanceKm": 1150
+    }
+  ],
+  "optimizationWeights": {
+    "homeAway": 5,
+    "travel": 1,
+    "restFairness": 3
+  }
+}

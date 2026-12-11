@@ -1,0 +1,68 @@
+{
+  "status" : "SUCCESS",
+  "leagueName" : "International Cricket League",
+  "totalTeams" : 4,
+  "totalRequiredMatches" : 6,
+  "scheduledMatches" : 6,
+  "unscheduledMatches" : 0,
+  "message" : "A complete single round-robin schedule was generated and all hard constraints passed.",
+  "hardConstraintValidation" : {
+    "noSelfMatches" : true,
+    "everyPairPlaysExactlyOnce" : true,
+    "oneMatchPerTeamPerDay" : true,
+    "noOverlappingMatchesForSameTeam" : true,
+    "onlyAvailableVenuesDatesAndSlots" : true,
+    "noVenueTimeSlotConflicts" : true
+  },
+  "fixtures" : [ {
+    "matchNumber" : 1,
+    "homeTeam" : "India",
+    "awayTeam" : "Australia",
+    "date" : "2027-01-10",
+    "time" : "10:00",
+    "venue" : "Pune"
+  }, {
+    "matchNumber" : 2,
+    "homeTeam" : "England",
+    "awayTeam" : "India",
+    "date" : "2027-01-12",
+    "time" : "10:00",
+    "venue" : "Pune"
+  }, {
+    "matchNumber" : 3,
+    "homeTeam" : "India",
+    "awayTeam" : "South Africa",
+    "date" : "2027-01-14",
+    "time" : "10:00",
+    "venue" : "Pune"
+  }, {
+    "matchNumber" : 4,
+    "homeTeam" : "Australia",
+    "awayTeam" : "England",
+    "date" : "2027-01-14",
+    "time" : "10:00",
+    "venue" : "Mumbai"
+  }, {
+    "matchNumber" : 5,
+    "homeTeam" : "South Africa",
+    "awayTeam" : "Australia",
+    "date" : "2027-01-12",
+    "time" : "14:00",
+    "venue" : "Pune"
+  }, {
+    "matchNumber" : 6,
+    "homeTeam" : "England",
+    "awayTeam" : "South Africa",
+    "date" : "2027-01-10",
+    "time" : "14:00",
+    "venue" : "Pune"
+  } ],
+  "optimization" : {
+    "totalPenaltyScore" : 3040.0,
+    "homeAwayPenalty" : 8.0,
+    "travelDistanceKm" : 3000.0,
+    "restFairnessPenalty" : 0.0,
+    "method" : "Backtracking + deterministic best-improvement local search",
+    "note" : "Soft constraints are optimized heuristically. The result is the best schedule found by the configured search, not a proof of global optimum."
+  }
+}
